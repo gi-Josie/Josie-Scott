@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Josie Scott | Portfolio</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/butterfly-hover.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Economica">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: DevFolio - v4.9.1
+  * Template URL: https://bootstrapmade.com/devfolio-bootstrap-portfolio-html-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+
+
+<style>
+
+.cv { z-index: 5;
+	float: left;
+	position: relative;
+	top: 50px;
+	left: 0px;
+		 }
+
+.cv:hover img {
+  transform: scale(1.3);
+}
+
+.cv-img {
+  display: block;
+  overflow: hidden;
+}
+
+.cv-img img {
+  transition: all 1s;
+}
+
+.cv .w-like {
+  font-size: 2.5rem;
+  color: #343a40;
+  float: right;
+  position: relative;
+  top: -50px;
+}
+
+.cv .w-like a {
+  color: #343a40;
+}
+
+.title-left:before {
+  content: "";
+  position: absolute;
+  height: 3px;
+  background-color: #e6e4ea;
+  width: 100px;
+  bottom: -12px;
+}
+
+.about-info { color: #e6e4ea; }
+
+.title-left { color: #e6e4ea; }
+
+.title-s { color: #e6e4ea; }
+
+.skill-mf { color: #e6e4ea; }
+
+.lead { color: #e6e4ea; }
+
+.ico-circle { color: #FFBE1E; }
+
+.service-ico { color: #FFBE1E; }
+
+.counter-ico { color: #FFBE1E; }
+
+.dark-mode a {
+  color: #e6e4ea;
+  text-decoration: none;
+  transition: all 0.5s ease-in-out;
+}
+
+.dark-mode a:hover {
+  color: #FFBE1E !important;
+  text-decoration: none;
+  transition: all 0.5s ease-in-out;
+}
+
+</style>
+
+</head>
+
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top">
+    <div class="container d-flex align-items-center justify-content-between">
+
+      <h1 class="logo"><!--<a href="https://voxmachina.framer.ai" target="_blank" OnMouseOver="img1.src='assets/img/voxmachina-hover.png'" OnMouseOut="img1.src='assets/img/voxmachina.png'" onFocus="this.blur()"><img name="img1" src="assets/img/voxmachina.png" alt="" width="184" height="50" border="0"></a> <a href="index.html">| Josie Scott</a>--><a href="index.html" OnMouseOver="img2.src='assets/img/shield-swords-hover.png'" OnMouseOut="img2.src='assets/img/shield-swords.png'" onFocus="this.blur()"><img name="img2" src="assets/img/shield-swords.png" alt="" width="72" height="72" border="0"></a></h1>
+      <!-- Uncomment below if you prefer to use an image logo -->
+      <!--<a href="index.html" class="logo"><img src="assets/img/flower-logo.png" alt="" class="img-fluid"></a>-->
+
+      <nav id="navbar" class="navbar">
+        <ul>
+          <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
+          <li><a class="nav-link scrollto" href="#about">About</a></li>
+          <li><a class="nav-link scrollto" href="#services">Services</a></li>
+          <li><a class="nav-link scrollto" href="#work">Work</a></li>
+          <li><a class="nav-link scrollto" href="#blog">Blog</a></li>
+          <li class="dropdown"><a href="#"><span>More</span> <i class="bi bi-chevron-down"></i></a>
+            <ul>
+		  <li><a href="https://voxmachina.framer.ai">voxmachina</a></li>
+              <li><a href="portfolio-details.html">Portfolio</a></li>
+              <li class="dropdown"><a href="#"><span>Art + Travel Galleries</span><i class="bi bi-chevron-right"></i></a>
+                <ul>
+                  <li><a href="ps.html">Photoshop</a></li>
+                  <li><a href="travel.html">Travel</a></li>
+                  <!--<li><a href="#">Deep Drop Down</a></li>
+                  <li><a href="#">Deep Drop Down</a></li>-->
+                </ul>
+              </li>
+		  <!--<li><a href="ps.html">Art Gallery</a></li>-->
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="archives-list.html">Archives</a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav><!-- .navbar -->
+
+    </div>
+  </header><!-- End Header -->
+
+  <!-- ======= Hero Section ======= -->
+  <div id="hero" class="hero route bg-image" style="background-image: url(assets/img/time-zones-map.jpg)">
+    <!--<div id="hero" class="hero route bg-image">-->
+    <!--<div class="overlay-itro"></div>-->
+    <div class="hero-content display-table">
+      <div class="table-cell">
+        <div class="container" style="width: 720px; margin: 0 auto 0 auto;">
+          <!--<p class="display-6 color-d">Hello, world!</p>-->
+          <h1 style="position: relative; top: 0px; left: 0px; color: #e6e4ea; font-size: 36px;"><em>Bonjour, je m'appelle</em> <span class="hero-title mb-4" style="position: relative; top: 10px;">Josie Scott</span></h1>
+          <p class="hero-subtitle" style="position: relative; top: -10px; left: 150px; color: #FFBE1E;"><span class="typed" data-typed-items="Analyst, Strategist, Designer, Developer."></span></p>
+          <!--<p class="pt-3"><a class="btn btn-primary btn js-scroll px-4" href="#about" role="button">More</a></p>-->
+        </div>
+      </div>
+    </div>
+
+            <!--<video autoplay muted loop playsinline>
+              <source src="assets/img/pexels-desk-4884233.mp4" type="video/mp4">
+            </video>-->
+
+            <video autoplay muted loop playsinline width="1520px">
+              <source src="assets/img/15377236-hd_1920_1080_24fps.mp4" type="video/mp4">
+            </video>
+            
+
+  </div><!-- End Hero Section -->
+
+  <main id="main" style="background-color: #acaea7;">
+
+    <!-- ======= About Section ======= -->
+    <section id="about" class="about-mf sect-pt4 route">
+      <div class="container">
+        <div class="row">
+          <!--<p>&nbsp;</p>
+          <p>&nbsp;</p>-->
+          <div class="col-sm-12">
+            <div class="box-shadow-full" style="background-image: url(assets/img/slide6_bg-x.jpg)">
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="row">
+                    <div class="col-sm-6 col-md-5">
+                      <div class="about-img">
+                        <!--<img src="assets/img/avatar-small-bw.jpg" class="img-fluid rounded b-shadow-a" alt="">-->
+				<img src="assets/img/josie-soft3.png" class="img-fluid rounded b-shadow-a" alt="">
+                      </div>
+                    </div>
+                    <div class="col-sm-6 col-md-7">
+                      <div class="about-info">
+				
+                        <p style="margin-top: 180px;"><span class="title-s">Name: </span> <span>Josie Scott</span></p>
+                        <p><span class="title-s">Profile: </span> <span>Independent Contractor</span></p> 
+                          <!--<ul>
+                            <li><a href="https://www.ig.ca/" target="_blank">IG Wealth Management</a> +</li> 
+                            <li><a href="https://www.mackenzieinvestments.com/" target="blank">Mackenzie Investments</a></span></li>
+                          </ul>-->
+                        <p class="title-s"><span class="title-s">Email: </span> <span class="title-s dark-mode" style="font-weight: normal;"><a href="mailto:5ne9.josiescott@proton.me">5ne9.josiescott@proton.me</a></span></p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="skill-mf">
+                    <p class="title-s">Special Skills</p>
+                    <span style="color: #e6e4ea;">Superforecasting</span> <span class="pull-right" style="color: #e6e4ea;">85%</span>
+                    <div class="progress">
+                      <div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+			  <span style="color: #e6e4ea;">Battle Strategy</span> <span class="pull-right" style="color: #e6e4ea;">100%</span>
+                    <div class="progress">
+                      <div class="progress-bar" role="progressbar" style="width: 100%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                    <span style="color: #e6e4ea;">Analytics</span> <span class="pull-right" style="color: #e6e4ea;">75%</span>
+                    <div class="progress">
+                      <div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                    <span style="color: #e6e4ea;">Statistical Modeling</span> <span class="pull-right" style="color: #e6e4ea;">50%</span>
+                    <div class="progress">
+                      <div class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                    <span style="color: #e6e4ea;">Multi-variable Calculus</span> <span class="pull-right" style="color: #e6e4ea;">60%</span>
+                    <div class="progress">
+                      <div class="progress-bar" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+			  <span style="color: #e6e4ea;">Cryptography</span> <span class="pull-right" style="color: #e6e4ea;">35%</span>
+                    <div class="progress">
+                      <div class="progress-bar" role="progressbar" style="width: 35%" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="about-me pt-4 pt-md-0">
+                    <div class="title-box-2">
+                      <h5 class="title-left">
+                        About 
+                      </h5>
+                    </div>
+                    <p class="lead">
+                      Josie Scott is a social construct in gray-box testing;<br /> sole proprietor at voxmachina. 
+                    </p>
+
+			<div class="container" style="width: 360px; float: right; padding: 5px; position: relative; left: 25px;">
+                    <a href="https://voxmachina.framer.ai" target="_blank" OnMouseOver="img3.src='assets/img/voxmachina-logo-hover.png'" OnMouseOut="img3.src='assets/img/voxmachina-logo.png'" onFocus="this.blur()"><img name="img3" src="assets/img/voxmachina-logo.png" width="350px" align="right"></a>
+			</div>
+
+                    <p class="lead">
+                      Studied Art History and Philosophy before discovering Computer Science. A highly adaptable polymath who works well independently
+                      as well as  in team environments.
+                    </p>
+                    <p class="lead">
+                      Will relocate and travel. And can be very persuasive.
+                    </p>
+<img src="./assets/img/escr.png" width="620px" align="left">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- End About Section -->
+
+    <!-- ======= Services Section ======= -->
+    <section id="services" class="services-mf pt-5 route">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12">
+            <div class="title-box text-center">
+              <h3 class="title-a">
+                Services
+              </h3>
+              <p class="subtitle-a">
+                Hobbies that turned out to be marketable skills.
+              </p>
+              <div class="line-mf"></div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="service-box">
+              <div class="service-ico">
+                <span class="ico-circle"><i class="bi bi-bar-chart"></i></span>
+              </div>
+              <div class="service-content">
+                <h2 class="s-title">Forecasting</h2>
+                <p class="s-description text-center">
+                  Superforecasting &ndash; Enhanced forecasting with A.I.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="service-box">
+              <div class="service-ico">
+                <span class="ico-circle"><i class="bi bi-card-checklist"></i></span>
+              </div>
+              <div class="service-content">
+                <h2 class="s-title">Analytics</h2>
+                <p class="s-description text-center">
+                  Adobe and Google platforms.
+                </p>
+              </div>
+            </div>
+          </div>
+	    <div class="col-md-4">
+            <div class="service-box">
+              <div class="service-ico">
+                <span class="ico-circle"><i class="bi bi-calendar4-week"></i></span>
+              </div>
+              <div class="service-content">
+                <h2 class="s-title">Production and Design</h2>
+                <p class="s-description text-center">
+                  HTML, CSS, SCSS, JS and jQuery; Adobe CS. 
+                </p>
+              </div>
+            </div>
+          <!-- <div class="col-md-4">
+            <div class="service-box">
+              <div class="service-ico">
+                <span class="ico-circle"><i class="bi bi-bar-chart"></i></span>
+              </div>
+              <div class="service-content">
+                <h2 class="s-title">Statistical Modeling</h2>
+                <p class="s-description text-center">
+                  Mathematics and statistics, the use of descriptive techniques and predictive models to gain valuable knowledge from data &ndash; data analysis. 
+                </p>
+              </div>
+            </div> -->
+          </div>
+          <!-- <div class="col-md-4">
+            <div class="service-box">
+              <div class="service-ico">
+                <span class="ico-circle"><i class="bi bi-binoculars"></i></span>
+              </div>
+              <div class="service-content">
+                <h2 class="s-title">Multidisciplinary</h2>
+                <p class="s-description text-center">
+                  Using machine learning techniques and neural networks for statistical modeling and advanced analytics.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="service-box">
+              <div class="service-ico">
+                <span class="ico-circle"><i class="bi bi-brightness-high"></i></span>
+              </div>
+              <div class="service-content">
+                <h2 class="s-title">Multi-variable Calculus</h2>
+                <p class="s-description text-center">
+                  Extracting information and discovering patterns in large data sets.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="service-box">
+              <div class="service-ico">
+                <span class="ico-circle"><i class="bi bi-calendar4-week"></i></span>
+              </div>
+              <div class="service-content">
+                <h2 class="s-title">Production and Design</h2>
+                <p class="s-description text-center">
+                  HTML, CSS, SCSS, some JS and jQuery. Adobe Creative Suite. Content management systems. Basecamp and Workfront.
+                </p>
+              </div>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </section><!-- End Services Section -->
+
+    <!-- ======= Counter Section ======= -->
+    <div class="section-counter paralax-mf bg-image" style="background-image: url(assets/img/time-zones-map.jpg)">
+      <div class="overlay-mf"></div>
+      <div class="container position-relative">
+        <div class="row">
+          <div class="col-sm-3 col-lg-3">
+            <div class="counter-box pt-4 pt-md-0">
+              <div class="counter-ico">
+                <span class="ico-circle"><i class="bi bi-award"></i></span>
+              </div>
+              <div class="counter-num">
+                <p data-purecounter-start="0" data-purecounter-end="5" data-purecounter-duration="1" class="counter purecounter"></p>
+                <span class="counter-text">YEARS OF FORECASTING EXPERIENCE</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-3 col-lg-3">
+            <div class="counter-box counter-box pt-4 pt-md-0">
+              <div class="counter-ico">
+                <span class="ico-circle"><i class="bi bi-brightness-high"></i></span>
+              </div>
+              <div class="counter-num">
+                <p data-purecounter-start="0" data-purecounter-end="450" data-purecounter-duration="1" class="counter purecounter"></p>
+                <span class="counter-text">DOCUMENTED FORECASTS</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-3 col-lg-3">
+            <div class="counter-box pt-4 pt-md-0">
+              <div class="counter-ico">
+                <span class="ico-circle"><i class="bi bi-trophy"></i></span>
+              </div>
+              <div class="counter-num">
+                <p data-purecounter-start="0" data-purecounter-end="448" data-purecounter-duration="1" class="counter purecounter"></p>
+                <span class="counter-text">HITS</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-3 col-lg-3">
+            <div class="counter-box pt-4 pt-md-0">
+              <div class="counter-ico">
+                <span class="ico-circle"><i class="bi bi-journal-richtext"></i></span>
+              </div>
+              <div class="counter-num">
+                <p data-purecounter-start="0" data-purecounter-end="2" data-purecounter-duration="1" class="counter purecounter"></p>
+                <span class="counter-text">MISSES</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+<div class="cv">
+<a href="assets/img/work/cv-bg.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
+ <div class="cv-img">
+<img src="assets/img/work/cv-bg.png" width="406px" height="450px" border="0" class="img-fluid">
+ </div>
+</a>
+
+                    <div class="w-like">
+                      <a href="https://gi-josie.github.io/gi-Josie/jscott-resume.pdf">PDF <span class="bi bi-plus-circle"></span></a>
+                    </div>
+                 
+</div><!-- //CV -->
+
+      </div>
+    </div><!-- End Counter Section -->
+
+    <!-- ======= Portfolio Section ======= -->
+    <section id="work" class="portfolio-mf sect-pt4 route">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12">
+            <div class="title-box text-center" style="position: relative; left: -180px;">
+              <h3 class="title-a">
+                Curriculum Vitae
+              </h3>
+              <p class="subtitle-a">
+                Recent Projects
+              </p>
+              <div class="line-mf"></div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="work-box">
+              <a href="assets/img/work/work-1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox">
+                <div class="work-img">
+                  <img src="assets/img/work/work-1.jpg" alt="" class="img-fluid">
+                </div>
+              </a>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">IG Wealth Management</h2>
+                    <div class="w-more">
+                      <span class="w-ctegory">Production and Design</span>  <span class="w-date"> </span>
+                    </div>
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <a href="portfolio-details.html"> <span class="bi bi-plus-circle"></span></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="work-box">
+              <a href="assets/img/work/work-2.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
+                <div class="work-img">
+                  <img src="assets/img/work/work-2.png" alt="" class="img-fluid">
+                </div>
+              </a>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">IG Wealth Management</h2>
+                    <div class="w-more">
+                      <span class="w-ctegory">Production and Design</span>  <span class="w-date"></span>
+                    </div>
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <a href="portfolio-details.html"> <span class="bi bi-plus-circle"></span></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="work-box">
+              <a href="assets/img/work/work-3.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox">
+                <div class="work-img">
+                  <img src="assets/img/work/work-3.jpg" alt="" class="img-fluid">
+                </div>
+              </a>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">IGM Financial</h2>
+                    <div class="w-more">
+                      <span class="w-ctegory">Production and Design</span>  <span class="w-date"></span>
+                    </div>
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <a href="portfolio-details.html"> <span class="bi bi-plus-circle"></span></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="work-box">
+              <a href="assets/img/work/work-4.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
+                <div class="work-img">
+                  <img src="assets/img/work/work-4.png" alt="" class="img-fluid">
+                </div>
+              </a>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">Source</h2>
+                    <div class="w-more">
+                      <span class="w-ctegory">Production and Design</span>  <span class="w-date"></span>
+                    </div>
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <a href="portfolio-details.html"> <span class="bi bi-plus-circle"></span></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="work-box">
+              <a href="assets/img/work/work-5.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
+                <div class="work-img">
+                  <img src="assets/img/work/work-5.png" alt="" class="img-fluid">
+                </div>
+              </a>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">Mackenzie Investments</h2>
+                    <div class="w-more">
+                      <span class="w-ctegory">Production and Design</span>  <span class="w-date"></span>
+                    </div>
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <a href="portfolio-details.html"> <span class="bi bi-plus-circle"></span></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="work-box">
+              <a href="assets/img/work/work-6.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox">
+                <div class="work-img">
+                  <img src="assets/img/work/work-1.jpg" alt="" class="img-fluid">
+                </div>
+              </a>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">Advantage Plus</h2>
+                    <div class="w-more">
+                      <span class="w-ctegory">Production and Design</span>  <span class="w-date"></span>
+                    </div>
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <a href="portfolio-details.html"> <span class="bi bi-plus-circle"></span></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section><!-- End Portfolio Section -->
+
+    <!-- ======= Testimonials Section ======= -->
+    <div class="testimonials paralax-mf bg-image" style="background-image: url(assets/img/time-zones-map.jpg)">
+      <div class="overlay-mf"></div>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+
+            <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
+              <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                  <div class="testimonial-box">
+
+                    <p class="subtitle-a" style="color: #fff; padding-top: 10px;">
+                    Projects from 2018 and earlier.
+                    </p>
+
+                    <div class="line-mf" style="background-color: #ffffff !important; margin-bottom: 20px;"></div>
+
+                    <img src="assets/img/work/sample2.png" width="350px">&nbsp;
+                    <img src="assets/img/work/sample1.png" width="350px">&nbsp;
+                    <img src="assets/img/work/sample3.png" width="350px">&nbsp;
+
+                    <!--<div class="author-test">
+                      <img src="assets/img/testimonial-2.jpg" alt="" class="rounded-circle b-shadow-a">
+                      <span class="author">&ldquo;Courage, my fine dragon.&rdquo;</span>
+                    </div>
+                    <div class="content-test">
+                      <p class="description lead">
+                        Le Comte de Lautr&eacute;amont (Isidore Lucien Ducasse)
+                      </p>
+                    </div>-->
+                  </div>
+                </div><!-- End testimonial item -->
+
+                <div class="swiper-slide">
+                  <div class="testimonial-box">
+
+                    <img src="assets/img/work/sample5.png" width="350px">&nbsp;
+                    <img src="assets/img/work/sample4.png" width="350px">&nbsp;
+                    <img src="assets/img/work/sample6.png" width="350px">&nbsp;
+
+                    <p class="subtitle-a" style="color: #fff; padding-top: 10px;"><a class="btn btn-primary btn" href="ps.html" role="button" style="background-color: #000; border: 0px; border-radius: 50px; transition: all 0.4s;"><i class="bi bi-arrow-right-short" style="font-size: 28px;"></i></a></p>
+
+                    <!--<div class="author-test">
+                      <img src="assets/img/testimonial-4.jpg" alt="" class="rounded-circle b-shadow-a">
+                      <span class="author">&ldquo;I will take fate by the throat.&rdquo;</span>
+                    </div>
+                    <div class="content-test">
+                      <p class="description lead">
+                        Ludwig van Beethoven
+                      </p>
+                    </div>-->
+                  </div>
+                </div><!-- End testimonial item -->
+
+                <div class="swiper-slide">
+                  <div class="testimonial-box">
+
+                    <img src="assets/img/work/v-splitLevel-sample.png" width="350px">&nbsp;
+                    <img src="assets/img/work/sample8.jpg" width="350px">&nbsp;
+                    <img src="assets/img/work/sample9.png" width="350px">&nbsp;
+
+                    <p class="subtitle-a" style="color: #fff; padding-top: 10px;"><a class="btn btn-primary btn back" href="ps.html" role="button" style="background-color: #000; border: 0px; border-radius: 50px; transition: all 0.4s;"><i class="bi bi-arrow-right-short" style="font-size: 28px;"></i></a></p>
+                    
+                  </div>
+                </div><!-- End testimonial item -->
+
+                <div class="swiper-slide">
+                  <div class="testimonial-box">
+
+                    <img src="assets/img/work/sample-sr.png" width="350px">&nbsp;
+                    <img src="assets/img/work/sample-sm.png" width="350px">&nbsp;
+                    <img src="assets/img/work/sample-sm-subpage.png" width="350px">&nbsp;
+
+                    <p class="subtitle-a" style="color: #fff; padding-top: 10px;"><a class="btn btn-primary btn back" href="ps.html" role="button" style="background-color: #000; border: 0px; border-radius: 50px; transition: all 0.4s;"><i class="bi bi-arrow-right-short" style="font-size: 28px;"></i></a></p>
+                    
+                  </div>
+                </div><!-- End testimonial item -->
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+
+             <div id="testimonial-mf" class="owl-carousel owl-theme">
+          
+        </div> 
+          </div>
+        </div>
+      </div>
+    </div><!-- End Testimonials Section -->
+
+    <!-- ======= Blog Section ======= -->
+    <section id="blog" class="blog-mf sect-pt4 route">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12">
+            <div class="title-box text-center">
+              <a href="https://darkhorse.framer.ai" target="_blank"><img src="./assets/img/blog/darkhorse-header.png" width="545px"></a>
+              <!--<h3 class="title-a">
+                DARKHORSE 
+              </h3>-->
+              <p class="subtitle-a">
+                (formerly Sotto Voce)
+              </p>
+              <div class="line-mf"></div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+
+	    <div class="col-md-4">
+            <div class="card card-blog">
+              <div class="card-img">
+                <a href="https://darkhorse.framer.ai"><img src="./assets/img/blog/bookshelf.jpg" alt="" class="img-fluid"></a>
+              </div>
+              <div class="card-body">
+                <div class="card-category-box">
+                  <div class="card-category">
+                    <h6 class="category">History</h6>
+                  </div>
+                </div>
+                <h3 class="card-title"><a href="https://darkhorse.framer.ai">Online Library</a></h3>
+                <p class="card-description">
+                <a class="button" href="https://standardebooks.org/" target="_blank">Standard Ebooks</a> has a really nice website. Each book has beautiful cover art, it's easy to read and navigate, and all the footnotes are inline linked, making it even easier to jump back and forth than a physical book.</p>
+              </div>
+              <div class="card-footer">
+                <div class="post-author">
+                  <a href="#">
+                    <img src="assets/img/avatar-cutout.jpg" alt="" class="avatar rounded-circle">
+                    <span class="author">Josie Scott</span>
+                  </a>
+                </div>
+                <div class="post-date">
+                  <span class="bi bi-clock"></span> 2 min
+                </div>
+              </div>
+            </div>
+          </div><!-- /COL 1 -->
+
+	    <div class="col-md-4">
+            <div class="card card-blog">
+              <div class="card-img">
+                <a href="blog.html#PerpetualBeta"><img src="assets/img/ps/war-horses.jpg" alt="" class="img-fluid"></a>
+              </div>
+              <div class="card-body">
+                <div class="card-category-box">
+                  <div class="card-category">
+                    <h6 class="category">(Time) Travel</h6>
+                  </div>
+                </div>
+                <h3 class="card-title"><a href="https://darkhorse.framer.ai">Ochlocracy</a></h3>
+                <p class="card-description">
+                   <h3>And The New Renaissance</h3>
+
+    <p><a class="button" href="https://youtu.be/TCvixEyV10Q?si=ED7YB0FKoyKsHskL" target="_blank">A New Renaissance</a> is coming, to wake us from the techno-fascist nightmare we are all trapped in.</p>
+              </div>
+              <div class="card-footer">
+                <div class="post-author">
+                  <a href="#">
+                    <img src="assets/img/avatar-cutout.jpg" alt="" class="avatar rounded-circle">
+                    <span class="author">Josie Scott</span>
+                  </a>
+                </div>
+                <div class="post-date">
+                  <span class="bi bi-clock"></span> 5 min
+                </div>
+              </div>
+            </div>
+          </div><!-- /COL 2 -->
+
+	    <div class="col-md-4">
+            <div class="card card-blog">
+              <div class="card-img">
+                <a href="blog.html#BayesTheorem"><img src="assets/img/blog/Bayes_Theorem_MMB_01-5a2d2664aad52b00368514ca.jpg" alt="" class="img-fluid"></a>
+              </div>
+              <div class="card-body">
+                <div class="card-category-box">
+                  <div class="card-category">
+                    <h6 class="category">Technology</h6>
+                  </div>
+                </div>
+                <h3 class="card-title"><a href="blog.html#BayesTheorem">Bayes' Theorem</a></h3>
+                <p class="card-description">
+			Conditional probablities. IF statements. Addition, subtraction, multiplicaton and division &ndash; the simple mathematics of Bayesian reasoning &ndash; can be
+			applied to almost anything. </p>
+              </div>
+              <div class="card-footer">
+                <div class="post-author">
+                  <a href="#">
+                    <img src="assets/img/avatar-cutout.jpg" alt="" class="avatar rounded-circle">
+                    <span class="author">Josie Scott</span>
+                  </a>
+                </div>
+                <div class="post-date">
+                  <span class="bi bi-clock"></span> 3 min
+                </div>
+              </div>
+            </div>
+          </div><!-- /COL 3 -->
+          
+          
+        </div>
+      </div>
+    </section><!-- End Blog Section -->
+
+    <!-- ======= Contact Section ======= -->
+    <section id="contact" class="paralax-mf footer-paralax bg-image sect-mt4 route" style="background-image: url(assets/img/time-zones-map.jpg);">
+      <div class="overlay-mf"></div>
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12">
+            <div class="contact-mf">
+              <div id="contact" class="box-shadow-full" style="background-image: url(assets/img/camo-bg.jpg)">
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="title-box-2">
+                      <h5 class="title-left" style="color: #e6e4ea !important;">
+                        Contact
+                      </h5>
+                    </div>
+                    <div>
+
+                      <ul class="list-ico">
+                        <!--<li><span class="bi bi-geo-alt"></span> 329 WASHINGTON ST BOSTON, MA 02108</li>
+                        <li><span class="bi bi-phone"></span> (617) 557-0089</li>-->
+                        <li><span class="bi bi-envelope" style="color: #e6e4ea !important;"></span> <a href="mailto:5ne9.josiescott@proton.me">5ne9.josiescott@proton.me</a></li>
+                      </ul>
+
+                    <div class="socials">
+                      <ul>
+                        <li><a href="#"><span class="ico-circle"><i class="bi bi-facebook"></i></span></a></li>
+                        <li><a href="#"><span class="ico-circle"><i class="bi bi-instagram"></i></span></a></li>
+                        <li><a href="#"><span class="ico-circle"><i class="bi bi-twitter"></i></span></a></li>
+                        <li><a href="https://www.linkedin.com/in/JosieScott/"><span class="ico-circle"><i class="bi bi-linkedin"></i></span></a></li>
+                      </ul>
+                    </div>
+
+                     <br />
+
+                      <form action="forms/contact.php" method="post" role="form" class="php-email-form">
+                        <div class="row">
+                          <div class="col-md-12 mb-3">
+                            <div class="form-group">
+                              <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
+                            </div>
+                          </div>
+                          <div class="col-md-12 mb-3">
+                            <div class="form-group">
+                              <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
+                            </div>
+                          </div>
+                          <div class="col-md-12 mb-3">
+                            <div class="form-group">
+                              <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
+                            </div>
+                          </div>
+                          <div class="col-md-12">
+                            <div class="form-group">
+                              <textarea class="form-control" name="message" rows="5" placeholder="Message" required></textarea>
+                            </div>
+                          </div>
+                          <div class="col-md-12 text-center my-3">
+                            <div class="loading">Loading</div>
+                            <div class="error-message"></div>
+                            <div class="sent-message">Your message has been sent. Thank you!</div>
+                          </div>
+                          <div class="col-md-12 text-center">
+                            <button type="submit" class="button button-a button-big">Send Message</button>
+                          </div>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="title-box-2">
+                      <h5 class="title-left" style="color: #e6e4ea !important;">
+                        Time Zones
+                      </h5>
+                    </div>
+                    <div class="more-info">
+                      <p class="lead">
+                        
+                      </p>
+
+<!--<img src="assets/img/josie-courage.jpg" class="img-fluid rounded b-shadow-a" alt="">-->
+                      
+		<div style="margin-left: 35px;">
+
+<table>
+<tr>
+<td>
+                <script async defer id='202242312254716' src='https://widgets.worldtimeserver.com/Public.ashx?rid=202242312254716&theme=Analog&action=clock&wtsid=US-DC&hex=ffffff&city=Washington&size=large'></script>
+
+                <script async defer id='20224231234332' src='https://widgets.worldtimeserver.com/Public.ashx?rid=20224231234332&theme=Analog&action=clock&wtsid=US-MD&hex=ffffff&city=Annapolis&size=large'></script>
+
+                <script async defer id='202242312185656' src='https://widgets.worldtimeserver.com/Public.ashx?rid=202242312185656&theme=Analog&action=clock&wtsid=FR&hex=ffffff&city=Lyon&size=large'></script>
+
+                <script async defer id='2022423123010393' src='https://widgets.worldtimeserver.com/Public.ashx?rid=2022423123010393&theme=Analog&action=clock&wtsid=DE&hex=ffffff&city=Berlin&size=large'></script>
+
+                <script async defer id='2022423122217894' src='https://widgets.worldtimeserver.com/Public.ashx?rid=2022423122217894&theme=Analog&action=clock&wtsid=PH&hex=ffffff&city=Manila&size=large'></script>
+</td>
+<td>
+                <script async defer id='202242312258791' src='https://widgets.worldtimeserver.com/Public.ashx?rid=202242312258791&theme=Analog&action=clock&wtsid=SG&hex=ffffff&city=Singapore City&size=large'></script>
+
+                <script async defer id='202242322514411' src='https://widgets.worldtimeserver.com/Public.ashx?rid=202242322514411&theme=Analog&action=clock&wtsid=JP&hex=ffffff&city=Kyoto&size=large'></script>
+
+                <script async defer id='2022423124128593' src='https://widgets.worldtimeserver.com/Public.ashx?rid=2022423124128593&theme=Analog&action=clock&wtsid=SE&hex=ffffff&city=Stockholm&size=large'></script>
+
+                <script async defer id='2022423225314336' src='https://widgets.worldtimeserver.com/Public.ashx?rid=2022423225314336&theme=Analog&action=clock&wtsid=ZA&hex=ffffff&city=Cape Town&size=large'></script>
+
+                <script async defer id='2022423123448194' src='https://widgets.worldtimeserver.com/Public.ashx?rid=2022423123448194&theme=Analog&action=clock&wtsid=KE&hex=ffffff&city=Nairobi&size=large'></script>
+</td>
+</tr>
+</table>
+
+<!--<img src="assets/img/logo.png" alt="" style="float: right; margin: 10px 0 0 0;">-->
+             
+		  </div>
+
+                      
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- End Contact Section -->
+
+  </main><!-- End #main -->
+
+  <!-- ======= Footer ======= -->
+  <footer style="background: #0e0e0e;">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12">
+          <div class="copyright-box">
+            <div class="credits">
+              <p class="copyright" style="color: #adb5bd;background-color:black;color:#adb5bd;text-decoration:none;padding:4px 6px;font-size:10pt;line-height:1.2;
+display:inline-block;border-radius:3px;">&copy; 2026 <a href="mailto:5ne9.josiescott@proton.me">Josie Scott</a> <!--Sources: <a style="background-color:black;color:#adb5bd;text-decoration:none;padding:4px 6px;font-size:10pt;line-height:1.2;
+display:inline-block;border-radius:3px;" href="http://unsplash.com/" target="_blank" rel="noopener noreferrer"><span style="display:inline-block;padding:2px 3px;">Unsplash</span></a> 
+&bull; <a style="background-color:black;color:#adb5bd;text-decoration:none;padding:4px 6px;font-size:10pt;line-height:1.2;display:inline-block;border-radius:3px;" 
+href="https://www.pexels.com/videos/" target="_blank" rel="noopener noreferrer"><span style="display:inline-block;padding:2px 3px;">Pexels</span></a> &bull; <a style="background-color:
+black;color:#adb5bd;text-decoration:none;padding:4px 6px;font-size:10pt;line-height:1.2;display:inline-block;border-radius:3px;" href="https://bootstrapmade.com/" target="_blank" 
+rel="noopener noreferrer"><span style="display:inline-block;padding:2px 3px;">BootstrapMade</span></a>--></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer><!-- End  Footer -->
+
+  <div id="preloader"></div>
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/typed.js/typed.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
